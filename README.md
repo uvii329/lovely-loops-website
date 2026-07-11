@@ -15,9 +15,7 @@ I designed and customized the website to create a professional online presence f
 - WordPress
 - Elementor
 - Hostinger
-- HTML
-- CSS
-- JavaScript
+
 
 ## Features
 
@@ -45,7 +43,7 @@ I designed and customized the website to create a professional online presence f
 
 ## Live Website
 
-The live domain is currently unavailable.
+The website is live at [lovelyloops.lk](https://lovelyloops.lk).
 
 ## Privacy
 
